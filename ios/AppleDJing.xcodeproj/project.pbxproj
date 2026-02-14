@@ -1,0 +1,404 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		044B7491C9C2E9393AD4A775 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E33EEF01288D675FE5AB68EF /* ContentView.swift */; };
+		09DA882FDF168EA4E271B747 /* AnalysisProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6B19F37C1EA320D84FF1995 /* AnalysisProgressView.swift */; };
+		293B9B12139B1834299A0533 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE4BDE60286A51012E25FF8 /* LibraryView.swift */; };
+		35D4ECA34942AA1A4D176DAB /* AnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102CA889C1191F5DD10606EB /* AnalysisService.swift */; };
+		41253FA91D607DF073F67092 /* SongDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5906128439E70769C91E433 /* SongDetailView.swift */; };
+		4C6FC20E4E4E5CD8143AF4C7 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C9305C812AB74F1B0D453F0 /* APIClient.swift */; };
+		842D58B9873042125462018A /* SetBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C576E7F6212697F93061E458 /* SetBuilderView.swift */; };
+		844B43CC0C153878975C312A /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214C7B1F40AEE4A01897206B /* SearchView.swift */; };
+		B4AA969A0CB3EBB8015A19D6 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = E80300E871B2C8FEFE0EF4F7 /* App.swift */; };
+		CC9526688007D81997621316 /* WebSocketClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83582789851D47B1508D81B7 /* WebSocketClient.swift */; };
+		CFB5B8F3602F34D56FEFCC46 /* MusicKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9C03709D21F3D633D134439 /* MusicKitService.swift */; };
+		F8B268635EFB658992289F88 /* Song.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4050900C70BF16D3A3A4BDF4 /* Song.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		077781124A35D0C0FA3065E6 /* AppleDJing.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AppleDJing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		102CA889C1191F5DD10606EB /* AnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisService.swift; sourceTree = "<group>"; };
+		1C9305C812AB74F1B0D453F0 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		214C7B1F40AEE4A01897206B /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		3EC8DE8A05C4A0BB2476EC8F /* AppleDJing.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AppleDJing.entitlements; sourceTree = "<group>"; };
+		4050900C70BF16D3A3A4BDF4 /* Song.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Song.swift; sourceTree = "<group>"; };
+		5AE4BDE60286A51012E25FF8 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		5DBFBDD9B198CE487572D3A6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		83582789851D47B1508D81B7 /* WebSocketClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketClient.swift; sourceTree = "<group>"; };
+		A5906128439E70769C91E433 /* SongDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongDetailView.swift; sourceTree = "<group>"; };
+		C576E7F6212697F93061E458 /* SetBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetBuilderView.swift; sourceTree = "<group>"; };
+		C6B19F37C1EA320D84FF1995 /* AnalysisProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisProgressView.swift; sourceTree = "<group>"; };
+		D9C03709D21F3D633D134439 /* MusicKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicKitService.swift; sourceTree = "<group>"; };
+		E33EEF01288D675FE5AB68EF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E80300E871B2C8FEFE0EF4F7 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		076B5D8FB7D68A8BF09E1148 /* AppleDJing */ = {
+			isa = PBXGroup;
+			children = (
+				E80300E871B2C8FEFE0EF4F7 /* App.swift */,
+				3EC8DE8A05C4A0BB2476EC8F /* AppleDJing.entitlements */,
+				E33EEF01288D675FE5AB68EF /* ContentView.swift */,
+				5DBFBDD9B198CE487572D3A6 /* Info.plist */,
+				B535B08FDC46D626F769F8DF /* Core */,
+				C470C22CCB8577341016EC60 /* Models */,
+				C433601003BEF11BEB9C0C49 /* Services */,
+				2905B36E413C07BCF9AD72E3 /* Views */,
+			);
+			path = AppleDJing;
+			sourceTree = "<group>";
+		};
+		0F437BF3B01EFA060F50E2FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				077781124A35D0C0FA3065E6 /* AppleDJing.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2905B36E413C07BCF9AD72E3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				454A46B5BA629FC4A3539218 /* Analysis */,
+				50CE1B32C163A569F042E5D7 /* Library */,
+				775DC803DB8ED8CBFF68FC80 /* Search */,
+				7FB3F01FF9EB158E64765F84 /* SetBuilder */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		35592A12077F19025604F73B = {
+			isa = PBXGroup;
+			children = (
+				076B5D8FB7D68A8BF09E1148 /* AppleDJing */,
+				0F437BF3B01EFA060F50E2FB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		454A46B5BA629FC4A3539218 /* Analysis */ = {
+			isa = PBXGroup;
+			children = (
+				C6B19F37C1EA320D84FF1995 /* AnalysisProgressView.swift */,
+			);
+			path = Analysis;
+			sourceTree = "<group>";
+		};
+		50CE1B32C163A569F042E5D7 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				5AE4BDE60286A51012E25FF8 /* LibraryView.swift */,
+				A5906128439E70769C91E433 /* SongDetailView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		586D13D7EA6A30A8FC1B509A /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				1C9305C812AB74F1B0D453F0 /* APIClient.swift */,
+				83582789851D47B1508D81B7 /* WebSocketClient.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		775DC803DB8ED8CBFF68FC80 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				214C7B1F40AEE4A01897206B /* SearchView.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		7FB3F01FF9EB158E64765F84 /* SetBuilder */ = {
+			isa = PBXGroup;
+			children = (
+				C576E7F6212697F93061E458 /* SetBuilderView.swift */,
+			);
+			path = SetBuilder;
+			sourceTree = "<group>";
+		};
+		B535B08FDC46D626F769F8DF /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				586D13D7EA6A30A8FC1B509A /* Network */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C433601003BEF11BEB9C0C49 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				102CA889C1191F5DD10606EB /* AnalysisService.swift */,
+				D9C03709D21F3D633D134439 /* MusicKitService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C470C22CCB8577341016EC60 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4050900C70BF16D3A3A4BDF4 /* Song.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8629DE52A7EA71F3C9C9B48E /* AppleDJing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3CA5A25866CFD09ED9297F57 /* Build configuration list for PBXNativeTarget "AppleDJing" */;
+			buildPhases = (
+				BC3D2F9AE1573D12701958C7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppleDJing;
+			packageProductDependencies = (
+			);
+			productName = AppleDJing;
+			productReference = 077781124A35D0C0FA3065E6 /* AppleDJing.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		90847C72D891C3C43FFF58F4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = F70D86660CC5F69356FDBFD6 /* Build configuration list for PBXProject "AppleDJing" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 35592A12077F19025604F73B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8629DE52A7EA71F3C9C9B48E /* AppleDJing */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC3D2F9AE1573D12701958C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C6FC20E4E4E5CD8143AF4C7 /* APIClient.swift in Sources */,
+				09DA882FDF168EA4E271B747 /* AnalysisProgressView.swift in Sources */,
+				35D4ECA34942AA1A4D176DAB /* AnalysisService.swift in Sources */,
+				B4AA969A0CB3EBB8015A19D6 /* App.swift in Sources */,
+				044B7491C9C2E9393AD4A775 /* ContentView.swift in Sources */,
+				293B9B12139B1834299A0533 /* LibraryView.swift in Sources */,
+				CFB5B8F3602F34D56FEFCC46 /* MusicKitService.swift in Sources */,
+				844B43CC0C153878975C312A /* SearchView.swift in Sources */,
+				842D58B9873042125462018A /* SetBuilderView.swift in Sources */,
+				F8B268635EFB658992289F88 /* Song.swift in Sources */,
+				41253FA91D607DF073F67092 /* SongDetailView.swift in Sources */,
+				CC9526688007D81997621316 /* WebSocketClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		065CFE6802032EDAD76BA918 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AppleDJing/AppleDJing.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = AppleDJing/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.appledjing.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		23F387FF4FE6A841A02DB6FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		5DEF820BF6DBDD43D7DF74C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		D75C55F05138FD65979067BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AppleDJing/AppleDJing.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = AppleDJing/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.appledjing.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3CA5A25866CFD09ED9297F57 /* Build configuration list for PBXNativeTarget "AppleDJing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				065CFE6802032EDAD76BA918 /* Debug */,
+				D75C55F05138FD65979067BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F70D86660CC5F69356FDBFD6 /* Build configuration list for PBXProject "AppleDJing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DEF820BF6DBDD43D7DF74C2 /* Debug */,
+				23F387FF4FE6A841A02DB6FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 90847C72D891C3C43FFF58F4 /* Project object */;
+}
