@@ -1,0 +1,5 @@
+Repository: apple-djing
+Generated: 2026-03-03
+
+Source: backend/app/__init__.py
+
